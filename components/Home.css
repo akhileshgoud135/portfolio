@@ -1,0 +1,12 @@
+.img{
+    height:300px;
+    width:300px;
+    border-radius:180px;
+    
+    
+}
+.right {
+    border-width:2px;
+    border-color:black;
+    padding:2px;
+}

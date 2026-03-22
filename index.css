@@ -1,0 +1,20 @@
+/* Global Fix for entire website */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Prevent horizontal scroll */
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Make all images responsive */
+/* img {
+  width: 100%;
+  max-height: 200px;
+  height: auto;
+  display: block;
+} */
